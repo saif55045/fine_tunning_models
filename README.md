@@ -17,8 +17,7 @@ This project implements three fine-tuning tasks using state-of-the-art transform
 
 ---
 
-
-## ðŸ–¼ï¸ Screenshots
+## 🖼️ Screenshots
 
 ![Screenshot](assets/Screenshot%202026-06-18%20212854.png)
 
@@ -505,13 +504,3 @@ For questions or issues, please refer to the course materials or contact the ins
 
 **Last Updated**: November 2, 2025
 
-
-## 🖼️ Screenshots
-
-![Screenshot](assets/Screenshot%202026-06-18%20212854.png)
-
-![Screenshot](assets/Screenshot%202026-06-18%20213004.png)
-
-![Screenshot](assets/Screenshot%202026-06-18%20213059.png)
-
-![Screenshot](assets/Screenshot%202026-06-18%20213151.png)
